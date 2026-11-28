@@ -24,7 +24,7 @@ export default function EvidenceStrip() {
                     <div>
                         <h2 className="section-heading">Evidence Behind Every Ingredient</h2>
                         <p className="lead">
-                            The science behind every ingredient in Rhythmia Heart Care &mdash;
+                            The science behind every ingredient in Rhythmia Heart Care,
                             developed by expert cardiologists to support your heart&rsquo;s
                             electrical rhythm and muscle function.
                         </p>

@@ -54,7 +54,7 @@ export default function Footer() {
                         <dt>Headquarters</dt>
                         <dd>
                             <address>
-                                71&ndash;75 Shelton Street<br />
+                                71-75 Shelton Street<br />
                                 Covent Garden<br />
                                 London WC2H 9JQ<br />
                                 England

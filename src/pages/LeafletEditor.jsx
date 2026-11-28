@@ -38,12 +38,12 @@ export default function LeafletEditor() {
                 <EditorInput label="Badge Text" value={data.front.badge} onChange={v => updateField('front.badge', v)} />
             </EditorSection>
 
-            <EditorSection title="Back Page - Header & Image">
+            <EditorSection title="Back Page: Header & Image">
                 <EditorInput label="Developed By" value={data.back.developedBy} onChange={v => updateField('back.developedBy', v)} />
                 <EditorInput label="Nature Image Overlay" value={data.back.natureImageText} onChange={v => updateField('back.natureImageText', v)} />
             </EditorSection>
 
-            <EditorSection title="Back Page - Introduction">
+            <EditorSection title="Back Page: Introduction">
                 <EditorInput label="Why Title" value={data.back.whyTitle} onChange={v => updateField('back.whyTitle', v)} />
                 <EditorInput label="Why Text" value={data.back.whyText} onChange={v => updateField('back.whyText', v)} textarea />
 
@@ -51,7 +51,7 @@ export default function LeafletEditor() {
                 <EditorInput label="Science Text" value={data.back.scienceText} onChange={v => updateField('back.scienceText', v)} textarea />
             </EditorSection>
 
-            <EditorSection title="Back Page - Benefits">
+            <EditorSection title="Back Page: Benefits">
                 {data.back.benefits && data.back.benefits.map((b, idx) => (
                     <div key={idx} style={{ marginBottom: '10px', padding: '10px', background: '#222', borderRadius: '4px' }}>
                         <EditorInput label={`Benefit ${idx + 1} Title`} value={b.title} onChange={v => updateObjectArrayItem('back.benefits', idx, 'title', v)} />
@@ -60,7 +60,7 @@ export default function LeafletEditor() {
                 ))}
             </EditorSection>
 
-            <EditorSection title="Back Page - Footer">
+            <EditorSection title="Back Page: Footer">
                 <EditorInput label="Email" value={data.back.contactEmail} onChange={v => updateField('back.contactEmail', v)} />
                 <EditorInput label="Website" value={data.back.contactWeb} onChange={v => updateField('back.contactWeb', v)} />
                 <EditorInput label="Social" value={data.back.contactSocial} onChange={v => updateField('back.contactSocial', v)} />

@@ -83,7 +83,7 @@ export default function ThankYouCardEditor() {
                 <label className="tyc-toggle-row">
                     <span className="tyc-toggle-text">
                         <span className="tyc-toggle-title">Show trim &amp; safe guides</span>
-                        <span className="tyc-toggle-desc">Preview only — hidden when saving PDF</span>
+                        <span className="tyc-toggle-desc">Preview only, hidden when saving PDF</span>
                     </span>
                     <input
                         type="checkbox"

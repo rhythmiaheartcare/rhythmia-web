@@ -33,7 +33,7 @@ export default function EveryHeartbeat() {
                         </div>
 
                         <div className="problem-stat">
-                            <span className="problem-stat-figure">10&ndash;20%</span>
+                            <span className="problem-stat-figure">10-20%</span>
                             <span className="problem-stat-label">
                                 of adults suffer with palpitations each year
                             </span>
@@ -47,7 +47,7 @@ export default function EveryHeartbeat() {
                             <p>
                                 Rhythmia was created by cardiologists who wanted to bring every
                                 evidence-based nutrient for heart rhythm together in a single daily
-                                formula &ndash; to support every beat, for people living with heart
+                                formula, to support every beat for people living with heart
                                 disease and for anyone who wants to protect their heart.
                             </p>
                         </div>

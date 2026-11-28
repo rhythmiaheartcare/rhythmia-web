@@ -109,7 +109,7 @@ export default function Navbar() {
 
                 <nav className="nav" aria-label="Primary">
                     <div className="container nav-inner">
-                        <Link to="/" className="nav-brand" aria-label="Rhythmia Heart Care — home" onClick={close}>
+                        <Link to="/" className="nav-brand" aria-label="Rhythmia Heart Care home page" onClick={close}>
                             <img
                                 src="/assets/logo/Rhythmia_Care_Logo_Workmark_Red_Heart_Black_Copy_RGB.svg"
                                 alt=""

@@ -52,7 +52,7 @@ export default function Header() {
 
                         <motion.div className="hero-actions" variants={rise} initial="hidden" animate="show" custom={2}>
                             <Link to="/product" className="btn btn-primary btn-lg">
-                                Shop now — £24.99
+                                Shop now · £24.99
                             </Link>
                             {/* Second button on desktop; a text link on phones, where two
                                 stacked buttons would cost ~135px of a full-height hero. */}

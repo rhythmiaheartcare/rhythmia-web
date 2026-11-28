@@ -47,14 +47,19 @@ export const guarantee = {
    sheet (150 mg and 50 mg per capsule). */
 export const nutrition = [
     { name: 'Magnesium', form: 'as bisglycinate chelate', amount: '225 mg', nrv: '60%' },
-    { name: 'L-Taurine', form: null, amount: '300 mg', nrv: '—' },
-    { name: 'Coenzyme Q10', form: 'ubiquinone', amount: '100 mg', nrv: '—' },
+    { name: 'L-Taurine', form: null, amount: '300 mg', nrv: 'n/a' },
+    { name: 'Coenzyme Q10', form: 'ubiquinone', amount: '100 mg', nrv: 'n/a' },
     { name: 'Vitamin B1', form: 'thiamine', amount: '50 mg', nrv: '4546%' },
     { name: 'Vitamin B6', form: 'pyridoxine', amount: '30 mg', nrv: '2143%' },
     { name: 'Vitamin B12', form: 'methylcobalamin', amount: '250 µg', nrv: '10000%' },
     { name: 'Zinc', form: 'as picolinate', amount: '15 mg', nrv: '150%' },
 ]
 
-export const directions = 'Take 2 capsules daily with water. Do not exceed the recommended daily dose.'
+export const directions =
+    'Take 2 capsules a day with water, during or after a meal. For best results, take 1 with breakfast and 1 with lunch. Do not exceed the recommended daily dose.'
+
+/* Shown under Directions on the product page. */
+export const bestResults =
+    'For the most benefit, take Rhythmia every day for at least 90 days. Nutrient levels build up gradually, so give it a full three months.'
 
 export const storage = 'Keep in a cool, dry place below 25 °C, away from direct sunlight and moisture.'
