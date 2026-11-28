@@ -56,7 +56,7 @@ export const nutrition = [
 ]
 
 export const directions =
-    'Take 2 capsules a day with water, during or after a meal. For best results, take 1 with breakfast and 1 with lunch. Do not exceed the recommended daily dose.'
+    'Take 2 capsules a day with water, during or after a meal. Do not exceed the recommended daily dose.'
 
 /* Shown under Directions on the product page. */
 export const bestResults =
