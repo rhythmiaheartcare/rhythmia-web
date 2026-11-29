@@ -72,7 +72,7 @@ export default function Product() {
 
                 <div className="product-cta">
                     <Link to="/product" className="btn btn-primary btn-lg">
-                        Shop Rhythmia — £24.99
+                        Shop Rhythmia · £24.99
                     </Link>
                 </div>
             </div>

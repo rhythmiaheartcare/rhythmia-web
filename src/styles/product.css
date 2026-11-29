@@ -524,6 +524,10 @@
     color: var(--fg-muted);
 }
 
+.nutrition-side p + p {
+    margin-top: var(--space-3);
+}
+
 .nutrition-side-title {
     font-family: var(--font-text);
     font-size: var(--text-xs);

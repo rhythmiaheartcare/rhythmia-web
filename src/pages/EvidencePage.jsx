@@ -116,7 +116,7 @@ export default function EvidencePage() {
     const [showTable, setShowTable] = useState(false)
     usePageMeta({
         title: 'The evidence',
-        description: 'The peer-reviewed research behind every ingredient in Rhythmia Heart Care — 38+ published studies on magnesium, CoQ10, taurine, thiamine, zinc and B12 and their role in heart rhythm.',
+        description: 'The peer-reviewed research behind every ingredient in Rhythmia Heart Care: 38+ published studies on magnesium, CoQ10, taurine, thiamine, zinc and B12 and their role in heart rhythm.',
         path: '/evidence',
     })
 
@@ -132,7 +132,7 @@ export default function EvidencePage() {
                         <motion.div variants={reveal} initial="hidden" animate="show" className="evidence-hero-copy">
                             <h1 className="evidence-hero-title">Understanding Your Heart Supplement</h1>
                             <p className="lead">
-                                The science behind every ingredient in Rhythmia Heart Care &mdash;
+                                The science behind every ingredient in Rhythmia Heart Care,
                                 developed by expert cardiologists to support your heart&rsquo;s
                                 electrical rhythm and muscle function.
                             </p>
@@ -226,7 +226,7 @@ export default function EvidencePage() {
                                                     {nutrition.map((row) => (
                                                         <tr key={row.name}>
                                                             <td className="summary-name">{row.name}</td>
-                                                            <td>{row.form || '—'}</td>
+                                                            <td>{row.form || ''}</td>
                                                             <td className="summary-amount">{row.amount}</td>
                                                             <td className="summary-level">{row.nrv}</td>
                                                         </tr>

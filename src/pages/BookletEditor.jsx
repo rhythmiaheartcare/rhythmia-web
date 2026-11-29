@@ -58,13 +58,13 @@ export default function BookletEditor() {
                 ))}
             </EditorSection>
 
-            <EditorSection title="Back Cover - Copy">
+            <EditorSection title="Back Cover: Copy">
                 <EditorInput label="Developed By" value={data.backCover.developedBy} onChange={v => updateField('backCover.developedBy', v)} />
                 <EditorInput label="Evidence Title" value={data.backCover.evidenceTitle} onChange={v => updateField('backCover.evidenceTitle', v)} />
                 <EditorInput label="Evidence Intro" value={data.backCover.evidenceIntro} onChange={v => updateField('backCover.evidenceIntro', v)} textarea />
             </EditorSection>
 
-            <EditorSection title="Back Cover - Ingredients">
+            <EditorSection title="Back Cover: Ingredients">
                 {data.backCover.ingredients.map((ing, idx) => (
                     <div key={idx} style={{ marginBottom: '10px', padding: '10px', background: '#222', borderRadius: '4px' }}>
                         <EditorInput label="Name" value={ing.name} onChange={v => updateObjectArrayItem('backCover.ingredients', idx, 'name', v)} />
@@ -74,7 +74,7 @@ export default function BookletEditor() {
                 ))}
             </EditorSection>
 
-            <EditorSection title="Back Cover - Contact & Legal">
+            <EditorSection title="Back Cover: Contact & Legal">
                 <EditorInput label="Disclaimer" value={data.backCover.disclaimer} onChange={v => updateField('backCover.disclaimer', v)} textarea />
                 <EditorInput label="Email" value={data.backCover.contactEmail} onChange={v => updateField('backCover.contactEmail', v)} />
                 <EditorInput label="Website" value={data.backCover.contactWeb} onChange={v => updateField('backCover.contactWeb', v)} />

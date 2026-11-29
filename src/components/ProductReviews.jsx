@@ -91,7 +91,7 @@ export default function ProductReviews({ reviews = [], loading = false }) {
                         </>
                     ) : (
                         <p className="reviews-count">
-                            No reviews yet — be the first to share your experience.
+                            No reviews yet. Be the first to share your experience.
                         </p>
                     )}
                 </div>

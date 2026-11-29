@@ -14,7 +14,7 @@ import { usePageMeta, useJsonLd } from '../hooks/usePageMeta'
 import { audiences } from '../data/evidence'
 import { founders } from '../data/people'
 import {
-    product, pricing, delivery, guarantee, nutrition, directions, storage,
+    product, pricing, delivery, guarantee, nutrition, directions, bestResults, storage,
 } from '../data/product'
 
 const EASE = [0.22, 1, 0.36, 1]
@@ -76,7 +76,7 @@ export default function ProductPage() {
     const plan = pricing[purchaseType]
 
     usePageMeta({
-        title: `${product.name} — ${product.tagline}`,
+        title: `${product.name} | ${product.tagline}`,
         description: `${product.description} ${product.capsules} capsules, ${product.perDay} a day. ${money(pricing.onetime.price)}, or subscribe for ${money(pricing.subscription.price)}/month. ${delivery.headline}.`,
         path: '/product',
         image: product.image,
@@ -175,7 +175,7 @@ export default function ProductPage() {
                             </p>
 
                             <p className="pdp-desc">
-                                {product.description} {product.capsules} capsules — {product.perDay} a day.
+                                {product.description} {product.capsules} capsules, {product.perDay} a day.
                             </p>
 
                             <fieldset className="pdp-options">
@@ -242,8 +242,9 @@ export default function ProductPage() {
 
                             <div className="nutrition-side">
                                 <div>
-                                    <h3 className="nutrition-side-title">Directions</h3>
+                                    <h3 className="nutrition-side-title">How to take it</h3>
                                     <p>{directions}</p>
+                                    <p>{bestResults}</p>
                                 </div>
                                 <div>
                                     <h3 className="nutrition-side-title">Storage</h3>
