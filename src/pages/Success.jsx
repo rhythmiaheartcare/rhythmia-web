@@ -1,9 +1,14 @@
 import { CheckCircle } from 'lucide-react'
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 
 import Footer from '../components/Footer'
+import { track } from '../lib/analytics'
 
 export default function Success() {
+    // Stripe sends buyers here after paying, so this closes the buy funnel.
+    useEffect(() => { track('purchase_completed') }, [])
+
     return (
         <>
             <main className="outcome">

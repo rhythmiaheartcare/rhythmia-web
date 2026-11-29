@@ -12,10 +12,12 @@
   "dependencies": {
     "@react-three/drei": "^9.105.6",
     "@react-three/fiber": "^8.15.19",
+    "@vercel/analytics": "^2.0.1",
     "embla-carousel-react": "^8.6.0",
     "firebase": "^12.7.0",
     "framer-motion": "^10.18.0",
     "lucide-react": "^0.562.0",
+    "posthog-js": "^1.455.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^7.11.0",
