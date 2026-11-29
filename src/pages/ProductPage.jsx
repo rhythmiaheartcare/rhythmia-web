@@ -10,6 +10,7 @@ import ProductReviews, { Stars } from '../components/ProductReviews'
 import Portrait from '../components/Portrait'
 import ProductGallery from '../components/ProductGallery'
 import { reviewService } from '../services/reviewService'
+import { track } from '../lib/analytics'
 import { usePageMeta, useJsonLd } from '../hooks/usePageMeta'
 import { audiences } from '../data/evidence'
 import { founders } from '../data/people'
@@ -119,7 +120,8 @@ export default function ProductPage() {
     }, [avg, reviews.length])
     useJsonLd(schema)
 
-    const handleCheckout = () => {
+    const handleCheckout = (placement) => {
+        track('checkout_clicked', { plan: purchaseType, price: plan.price, placement })
         const link = purchaseType === 'subscription'
             ? import.meta.env.VITE_STRIPE_LINK_SUBSCRIPTION
             : import.meta.env.VITE_STRIPE_LINK_ONETIME
@@ -181,19 +183,19 @@ export default function ProductPage() {
                             <fieldset className="pdp-options">
                                 <legend className="visually-hidden">Purchase options</legend>
                                 <label className={`pdp-option ${purchaseType === 'onetime' ? 'is-active' : ''}`}>
-                                    <input type="radio" name="purchase" value="onetime" checked={purchaseType === 'onetime'} onChange={() => setPurchaseType('onetime')} />
+                                    <input type="radio" name="purchase" value="onetime" checked={purchaseType === 'onetime'} onChange={() => { setPurchaseType('onetime'); track('plan_selected', { plan: 'onetime' }) }} />
                                     <span className="pdp-option-name">{pricing.onetime.label}</span>
                                     <span className="pdp-option-price">{money(pricing.onetime.price)}</span>
                                 </label>
                                 <label className={`pdp-option ${purchaseType === 'subscription' ? 'is-active' : ''}`}>
-                                    <input type="radio" name="purchase" value="subscription" checked={purchaseType === 'subscription'} onChange={() => setPurchaseType('subscription')} />
+                                    <input type="radio" name="purchase" value="subscription" checked={purchaseType === 'subscription'} onChange={() => { setPurchaseType('subscription'); track('plan_selected', { plan: 'subscription' }) }} />
                                     <span className="pdp-option-name">{pricing.subscription.label}</span>
                                     <span className="pdp-option-price">{money(pricing.subscription.price)}</span>
                                     <span className="pdp-option-save">{pricing.subscription.saving}</span>
                                 </label>
                             </fieldset>
 
-                            <button ref={buyRef} onClick={handleCheckout} className="btn btn-primary btn-lg btn-block pdp-buy">
+                            <button ref={buyRef} onClick={() => handleCheckout('main')} className="btn btn-primary btn-lg btn-block pdp-buy">
                                 {purchaseType === 'subscription' ? 'Subscribe now' : 'Buy now'}
                                 <span className="pdp-buy-sub">Secure checkout</span>
                             </button>
@@ -333,7 +335,7 @@ export default function ProductPage() {
                                 <strong>{money(plan.price)}</strong>
                                 <span>{plan.unit}</span>
                             </div>
-                            <button onClick={handleCheckout} className="btn btn-primary">
+                            <button onClick={() => handleCheckout('sticky_bar')} className="btn btn-primary">
                                 {purchaseType === 'subscription' ? 'Subscribe' : 'Buy now'}
                             </button>
                         </div>

@@ -1,8 +1,10 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 
 import Home from './pages/Home'
 import ScrollManager from './components/ScrollManager'
+import { vercelBeforeSend } from './lib/analytics'
 import './index.css'
 
 /* Home loads eagerly — it is the landing page. Everything else is split out, so
@@ -51,6 +53,7 @@ export default function App() {
                     <Route path="/stand-editor" element={<CduEditor />} />
                 </Routes>
             </Suspense>
+            <Analytics beforeSend={vercelBeforeSend} />
         </Router>
     )
 }
