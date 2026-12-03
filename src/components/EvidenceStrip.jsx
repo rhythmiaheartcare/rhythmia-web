@@ -4,9 +4,9 @@ import { ArrowRight } from 'lucide-react'
 
 /** The evidence page's three figures, as on the evidence page. */
 const STATS = [
-    ['6', 'Active Ingredients'],
-    ['38+', 'Published Studies'],
-    ['265k+', 'Patients in Research'],
+    ['7', 'Active Ingredients'],
+    ['50+', 'Published Studies'],
+    ['1M+', 'People in Research'],
 ]
 
 /** The evidence, in brief: the page's introduction and its three figures. */

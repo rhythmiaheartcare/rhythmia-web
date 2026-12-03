@@ -11,9 +11,9 @@ import { nutrition } from '../data/product'
 import { usePageMeta } from '../hooks/usePageMeta'
 
 const stats = [
-    ['6', 'Active Ingredients'],
-    ['38+', 'Published Studies'],
-    ['265k+', 'Patients in Research'],
+    ['7', 'Active Ingredients'],
+    ['50+', 'Published Studies'],
+    ['1M+', 'People in Research'],
 ]
 
 
@@ -116,7 +116,7 @@ export default function EvidencePage() {
     const [showTable, setShowTable] = useState(false)
     usePageMeta({
         title: 'The evidence',
-        description: 'The peer-reviewed research behind every ingredient in Rhythmia Heart Care: 38+ published studies on magnesium, CoQ10, taurine, thiamine, zinc and B12 and their role in heart rhythm.',
+        description: 'The peer-reviewed research behind every ingredient in Rhythmia Heart Care: 50+ published studies on magnesium, CoQ10, taurine, thiamine, zinc, vitamin B6 and B12 and their role in heart rhythm.',
         path: '/evidence',
     })
 
