@@ -636,9 +636,9 @@
     margin-top: var(--space-4);
 }
 
-/* The evidence page's figures, on the dark surface. */
-#evidence .evidence-stats {
-    margin-top: clamp(2.5rem, 5vw, 3.5rem);
+/* The research figures, on the dark surface. */
+#evidence .evidence-figures-intro {
+    color: var(--fg);
 }
 
 .evidence-note {

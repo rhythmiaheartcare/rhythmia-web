@@ -1,15 +1,9 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import EvidenceFigures from './EvidenceFigures'
 
-/** The evidence page's three figures, as on the evidence page. */
-const STATS = [
-    ['7', 'Active Ingredients'],
-    ['50+', 'Published Studies'],
-    ['1M+', 'People in Research'],
-]
-
-/** The evidence, in brief: the page's introduction and its three figures. */
+/** The evidence, in brief: the page's introduction and the research behind the formula. */
 export default function EvidenceStrip() {
     return (
         <section className="section" id="evidence" data-surface="ink">
@@ -35,20 +29,7 @@ export default function EvidenceStrip() {
                     </Link>
                 </motion.div>
 
-                <motion.dl
-                    className="evidence-stats"
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: '-60px' }}
-                    transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-                >
-                    {STATS.map(([num, label]) => (
-                        <div key={label}>
-                            <dt>{num}</dt>
-                            <dd>{label}</dd>
-                        </div>
-                    ))}
-                </motion.dl>
+                <EvidenceFigures />
             </div>
         </section>
     )

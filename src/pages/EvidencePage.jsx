@@ -5,16 +5,12 @@ import { ChevronDown, ExternalLink } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import CtaBand from '../components/CtaBand'
+import EvidenceFigures from '../components/EvidenceFigures'
 import { badges } from '../data/badges'
 import { ingredients, audiences } from '../data/evidence'
 import { nutrition } from '../data/product'
 import { usePageMeta } from '../hooks/usePageMeta'
 
-const stats = [
-    ['7', 'Active Ingredients'],
-    ['50+', 'Published Studies'],
-    ['1M+', 'People in Research'],
-]
 
 
 const reveal = {
@@ -138,19 +134,7 @@ export default function EvidencePage() {
                             </p>
                         </motion.div>
 
-                        <motion.dl
-                            className="evidence-stats"
-                            initial={{ opacity: 0, y: 20 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-                        >
-                            {stats.map(([num, label]) => (
-                                <div key={label}>
-                                    <dt>{num}</dt>
-                                    <dd>{label}</dd>
-                                </div>
-                            ))}
-                        </motion.dl>
+                        <EvidenceFigures animateOnView={false} />
                     </div>
                 </section>
 

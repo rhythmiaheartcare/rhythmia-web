@@ -61,6 +61,33 @@
     color: var(--fg-muted);
 }
 
+/* The research behind the formula: a line of copy and two large figures. */
+.evidence-figures {
+    margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.evidence-figures-intro {
+    font-size: var(--text-lg);
+    line-height: var(--leading-snug);
+    color: var(--fg);
+    max-width: 40rem;
+}
+
+.evidence-stats.is-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 52rem;
+    margin-top: var(--space-6);
+}
+
+.evidence-stats.is-pair dt {
+    font-size: clamp(3.5rem, 9vw, 6rem);
+}
+
+.evidence-stats.is-pair dd {
+    font-size: var(--text-base);
+    max-width: 18rem;
+}
+
 /* Still one row on phones, just smaller. */
 @media (max-width: 700px) {
     .evidence-stats {
@@ -75,7 +102,12 @@
         font-size: var(--text-3xl);
     }
 
-    .evidence-stats dd {
+    .evidence-stats.is-pair dt {
+        font-size: var(--text-4xl);
+    }
+
+    .evidence-stats dd,
+    .evidence-stats.is-pair dd {
         margin-top: var(--space-2);
         font-size: var(--text-xs);
         line-height: var(--leading-snug);
